@@ -1,0 +1,5 @@
+{
+  "name": "College Fund Manager",
+  "description": "A modern, responsive college money management web app for both Admin and Student roles, featuring interactive dashboards, transaction management, and request processing.",
+  "requestFramePermissions": []
+}
